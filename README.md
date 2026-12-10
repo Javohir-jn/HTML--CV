@@ -1,4 +1,4 @@
-# HTML--CV
+# HTML-CV
 
 ## How to Run
 Open `index.html` in a web browser (or open it with a local server such as VS Code Live Server).
